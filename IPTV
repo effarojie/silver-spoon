@@ -22,45 +22,7 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:okey/chunklist_b2596000_slENG.m3u8?id
 #KODIPROP:inputstream.adaptive.license_key=037c644cb92137ac5c8d653e952e4c8f:b3b2fcbe576a63cf3bbb9425da3de4cf
 
 
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",TV5
-https://live.mana2.my/Tv5/index.m3u8?auth_key=1764005786-a488d95a1e8e4136860f5fe1028b5b8b-0-58ee6e5bdc97d2764344a06eef845872&token=1764005786-a488d95a1e8e4136860f5fe1028b5b8b-0-58ee6e5bdc97d2764344a06eef845872
 
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",TVS
-https://live.mana2.my/TvS/index.m3u8?auth_key=1764005823-eb77f689494f4ae798b361d91b2c55be-0-fddc2f6660a449b8946c8e5f95133183&token=1764005823-eb77f689494f4ae798b361d91b2c55be-0-fddc2f6660a449b8946c8e5f95133183
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",TV AL-HIJRAH
-https://live.mana2.my/TvAlhijrah/index.m3u8?auth_key=1764005850-e0700570fd8d477c85903322b03140cb-0-84ccc940afc8efe390a7659263156825&token=1764005850-e0700570fd8d477c85903322b03140cb-0-84ccc940afc8efe390a7659263156825
-
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",BERNAMA
-https://live.mana2.my/Bernama/index.m3u8?auth_key=1764005946-bdeeb422c17e4c7ba42f2030ab7b51a2-0-cb812e1c193a2976036f1c7076a93e77&token=1764005946-bdeeb422c17e4c7ba42f2030ab7b51a2-0-cb812e1c193a2976036f1c7076a93e77
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",SUKE TV
-https://live.mana2.my/SukeTv/index.m3u8?auth_key=1764006011-0a8ef0ff24844e738c7d6617d9c7f511-0-308a42c05b2ec9d99ade135fb8c34e2b&token=1764006011-0a8ef0ff24844e738c7d6617d9c7f511-0-308a42c05b2ec9d99ade135fb8c34e2b
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",TV IKIM
-https://live.mana2.my/TvIkim/index.m3u8?auth_key=1764006867-9e244a1eee0047029298dc664168688e-0-02e83b8e09e1874006fb8c7187c163da&token=1764006867-9e244a1eee0047029298dc664168688e-0-02e83b8e09e1874006fb8c7187c163da
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",BORNEO TV
-https://live.mana2.my/BorneoTv/index.m3u8?auth_key=1764006909-55c07fb77a1c45b08f0bb075168c2515-0-8c0091d30f24eaac0b9be7eadaf74edc&token=1764006909-55c07fb77a1c45b08f0bb075168c2515-0-8c0091d30f24eaac0b9be7eadaf74edc
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",SELANGOR TV
-	https://live.mana2.my/SelangorTv/index.m3u8?auth_key=1764006933-b7231eda8d4348938e47dc36d673948f-0-b9041b9be0012010961f31367147992b&token=1764006933-b7231eda8d4348938e47dc36d673948f-0-b9041b9be0012010961f31367147992b
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",USIM TV
-https://live.mana2.my/UsimTV/tracks-v3a1/2025/11/24/12/56/15-05000.ts?token=1764006974-fbd9f0de094f4372a4ff88965bb38fef-0-586f51492a3b77a908f9169c1692588c&auth_key=1764006974-fbd9f0de094f4372a4ff88965bb38fef-0-826e5797d01b172d835ee7f62146e1af
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",DW
-https://live.mana2.my/DW/index.m3u8?auth_key=1764007043-45bc27c8052848df8a13438006059ff1-0-166b9144ac99c4a6437a2117f2dd98e1&token=1764007043-45bc27c8052848df8a13438006059ff1-0-166b9144ac99c4a6437a2117f2dd98e1
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",CNA
-https://live.mana2.my/CNA/tracks-v3a1/mono.m3u8?token=1764007090-ffe1370a38d143229f00e6b19c1617b0-0-53537d6233662a80e983f8fb3dacd5ec&auth_key=1764007090-ffe1370a38d143229f00e6b19c1617b0-0-bbbfb257366721fa352b19027743631e
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",RTB SUKMAINDERA
-https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8?id=2
-
-#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",TRANSTV
-https://video.detik.com/transtv/smil:transtv.smil/chunklist_w2114898498_b744100_sleng.m3u8
 
 #EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
 
@@ -90,6 +52,89 @@ https://video.detik.com/transtv/smil:transtv.smil/chunklist_w2114898498_b744100_
 
 #EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
 
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
+
+#EXTINF:-1 group-title="MALAYSIA IPTV" tvg-logo=" ",
 
 
 
